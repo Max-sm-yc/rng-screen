@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+data/
+runs/
+results/
+demo_inputs/
+tests.txt
+*.zip
+*.xlsx
+*.tsv
+*.csv
